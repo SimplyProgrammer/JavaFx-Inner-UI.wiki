@@ -1,4 +1,4 @@
-> ## Welcome to the InnerUI wiki!
+__## Welcome to the InnerUI wiki!
 ### Introduction 
 This library alows you to add custom inner window in to your javafx application, theese windows are looking very similar to windows in real windows system. You can easily add elements (Nodes) like buttons, labels and stuff like that. You can also customize window by your self by changing colors, sizes and others.
 ### Basic conception 
