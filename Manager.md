@@ -13,5 +13,10 @@ Since: 1.1.0
 <h4>static int IndexOf(WindowBase window)</h4>
 Gole: Return index of window on Manager's List. <br>
 Since: 1.1.0
+<br>
+<h4>static WindowBase GetRand()</h4>
+Gole: Return random window from Manager's List. <br>
+Since: 1.1.0
+<br>
 
 #
