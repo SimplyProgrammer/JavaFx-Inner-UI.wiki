@@ -2,7 +2,7 @@
 As we already know Manager do a lot of work and make whole thing easier to work with. But how it exctly works? Well we can say: "In simplicity is beauty!", Manager itself is something like Utility class, it means everything inside is static. Manager works on principle of one List and one ManagementThread. Manager's ManagementThread is thread with foreach loop where is everything doing, updating all windows, removing closed windows. Simply this is place where Manager manage all windows what is on his List. In version 1.0.0 and 1.0.5 this ManagementThread starts right after your Javafx application starts, and stop when your Javafx application stops (`System.exit(0)`). But since 1.1.0, it run only when some window exists. Always when you create a new instance ow any type of window it automaticaly add itself to Manager's List. Thats why, all what you need to do is<br> write somewhere `new EmptyWindow(100, 100, 300, 200, root);`.
 #
 ### Methods
-<h4>void Add(WindowBase window)</h4>
+<h4>static void Add(WindowBase window)</h4>
 Gole: Add any type of window in to manager. <br>
 Since: 1.0.0 - 1.0.5 <br>
 In 1.0.0 and 1.0.5 Manager has only this method which is practicaly useless because as we already know window add itself to Manager's list automaticaly use this method and we don't want to add one window twice! That's why you don't find this method since 1.1.0 it still exists but is not public any more.
