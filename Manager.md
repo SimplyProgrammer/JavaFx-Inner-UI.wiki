@@ -4,7 +4,7 @@ As we already know Manager do a lot of work and make whole thing easier to work 
 ### Methods
 <h4>void Add(WindowBase window)</h4>
 Gole: Add any type of window in to manager. <br>
-Since: 1.0.0 <br>
+Since: 1.0.0 - 1.0.5 <br>
 In 1.0.0 and 1.0.5 Manager has only this method which is practicaly useless because as we already know window add itself to Manager's list automaticaly use this method and we don't want to add one window twice! That's why you don't find this method since 1.1.0 it still exists but is not public any more.
 <br>
 <h4>static WindowBase Get(int index)</h4>
@@ -17,6 +17,14 @@ Since: 1.1.0
 <br>
 <h4>static WindowBase GetRand()</h4>
 Gole: Return random window from Manager's List. <br>
+Since: 1.1.0
+<br>
+<h4>static int ActiveCount()</h4>
+Gole: Return how many windows are updating right now. In other words size of Manager's List. <br>
+Since: 1.1.0
+<br>
+<h4>static boolean containsWindowType(Class<? extends WindowBase> type)</h4>
+Gole: Return true if Manager's List contains any window of type... <br>
 Since: 1.1.0
 <br>
 
