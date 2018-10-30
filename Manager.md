@@ -27,5 +27,13 @@ Since: 1.1.0
 Gole: Return true if Manager's List contains any window of type... <br>
 Since: 1.1.0
 <br>
+<h4>public static void CloseAll()</h4>
+Gole: Close all windows. <br>
+Since: 1.1.0
+<br>
+<h4>static boolean isSleeping()</h4>
+Gole: Return true if Management Thread is stopped. In other words return true if Manager's List is empty. <br>
+Since: 1.1.0
+<br>
 
 #
