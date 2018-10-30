@@ -11,5 +11,5 @@ Gole: Return window from Managers List by index. <br>
 Since: 1.1.0
 <br>
 <h4>static int IndexOf(WindowBase window)</h4>
-Gole: Return index of `window `on Managers List. <br>
+Gole: Return index of `window` on Managers List. <br>
 #
